@@ -36,12 +36,12 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0030 | It is a dynamic error if a step is unable or incapable of performing its function. |
 | D0033 | It is a dynamic error if the name specified is not the name of an in-scope option or variable. |
 | D0034 | On steps which allow independent specification of a namespace and a name, it is a dynamic error to specify a new namespace or prefix if the lexical value of the specified name contains a colon. |
-| D1000 | It is a dynamic error if the element (or document element) passed to p:make-map is not a c:param-set element. |
-| D1001 | It is a dynamic error if the computed value does not match the specified sequence type. |
-| D1002 | It is a dynamic error if any of the c:param elements are invalid. |
-| D1003 | It is a dynamic error if an input document arrives on a port and it does not match the allowed media types. |
-| D1004 | It is a dynamic error if the select is used and any input document is not an XML document. |
-| D1005 | It is a dynamic error if the body is not correctly encoded per the value of the encoding attribute. |
+| D0035 | It is a dynamic error if the element (or document element) passed to p:make-map is not a c:param-set element. |
+| D0036 | It is a dynamic error if the computed value does not match the specified sequence type. |
+| D0037 | It is a dynamic error if any of the c:param elements are invalid. |
+| D0038 | It is a dynamic error if an input document arrives on a port and it does not match the allowed media types. |
+| D0039 | It is a dynamic error if the select is used and any input document is not an XML document. |
+| D0040 | It is a dynamic error if the body is not correctly encoded per the value of the encoding attribute. |
 
 | Error code | Message    |
 |------------|------------|
@@ -93,18 +93,18 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0061 | It is a static error if a use-when expression refers to the context or attempts to refer to any documents or collections. |
 | S0062 | It is a static error if a required version attribute is not present. |
 | S0063 | It is a static error if the value of the version attribute is not a xs:decimal. |
-| S1001 | It is a static error if the code attribute is missing from any but the last p:catch, if the last p:catch has a code, or if any error code is repeated. |
-| S1002 | It is a static error if there is no primary input port. |
-| S1003 | It is a static error if an expression does not have a closing right curly bracket or if an unescaped right curly bracket occurs outside of an expression. |
-| S1004 | It is a static error if the step attribute is not specified, and there is no default readable port. It is a static error if the port attribute is not specified, and the step identified has no primary output port. |
-| S1005 | It is a static error if the port attribute is not specified, and the step identified has no primary output port. |
-| S1006 | It is a static error if the encoding specified is not supported by the implementation. |
-| S1007 | It is a static error if an encoding is specified and the content type is an XML media type. |
-| S1008 | It is a static error if the content type value specifies a character set and the encoding attribute is absent. |
-| S1009 | It is a static error if an encoding is specified and the content of the p:inline contains any XML markup. |
-| S1010 | It is a static error if any specified name is not the name of an in-scope step. |
-| S1011 | It is a static error if a p:choose has neither a p:when nor a p:otherwise. |
-| S1012 | It is a static error if a p:try does not have exactly one p:group and at least one p:catch. |
-| S1100 | It is a static error if there are any loops in the connections between steps and variables: no step can refer to a variable if there is any sequence of connections from that step that leads back to the input that provides the context node for the expression that defines the value of the variable. |
-| S1201 | It is a static error if the map contains any property name not recognized as a serialization parameter. |
-| S1202 | When the p:pipe is within an p:output of a compound step, it is a static error if the port identified by the p:pipe is not in the readable ports of the compound step and is not a readable port of a contained step. |
+| S0064 | It is a static error if the code attribute is missing from any but the last p:catch, if the last p:catch has a code, or if any error code is repeated. |
+| S0065 | It is a static error if there is no primary input port. |
+| S0066 | It is a static error if an expression does not have a closing right curly bracket or if an unescaped right curly bracket occurs outside of an expression. |
+| S0067 | It is a static error if the step attribute is not specified, and there is no default readable port. It is a static error if the port attribute is not specified, and the step identified has no primary output port. |
+| S0068 | It is a static error if the port attribute is not specified, and the step identified has no primary output port. |
+| S0069 | It is a static error if the encoding specified is not supported by the implementation. |
+| S0070 | It is a static error if an encoding is specified and the content type is an XML media type. |
+| S0071 | It is a static error if the content type value specifies a character set and the encoding attribute is absent. |
+| S0072 | It is a static error if an encoding is specified and the content of the p:inline contains any XML markup. |
+| S0073 | It is a static error if any specified name is not the name of an in-scope step. |
+| S0074 | It is a static error if a p:choose has neither a p:when nor a p:otherwise. |
+| S0075 | It is a static error if a p:try does not have exactly one p:group and at least one p:catch. |
+| S0076 | It is a static error if there are any loops in the connections between steps and variables: no step can refer to a variable if there is any sequence of connections from that step that leads back to the input that provides the context node for the expression that defines the value of the variable. |
+| S0077 | It is a static error if the map contains any property name not recognized as a serialization parameter. |
+| S0078 | When the p:pipe is within an p:output of a compound step, it is a static error if the port identified by the p:pipe is not in the readable ports of the compound step and is not a readable port of a contained step. |
