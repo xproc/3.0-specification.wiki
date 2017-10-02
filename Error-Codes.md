@@ -109,3 +109,4 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0076 | It is a static error if there are any loops in the connections between steps and variables: no step can refer to a variable if there is any sequence of connections from that step that leads back to the input that provides the context node for the expression that defines the value of the variable. |
 | S0077 |  |
 | S0078 | When the p:pipe is within an p:output of a compound step, it is a static error if the port identified by the p:pipe is not in the readable ports of the compound step and is not a readable port of a contained step. |
+| S0079 | It is a static error if comments or processing instructions occur as siblings of an element node that would be treated as an implicit inline. |
