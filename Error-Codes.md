@@ -42,7 +42,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0038 | It is a dynamic error if an input document arrives on a port and it does not match the allowed media types. |
 | D0039 | It is a dynamic error if the select is used and any input document is not an XML document. |
 | D0040 | It is a dynamic error if the body is not correctly encoded per the value of the encoding attribute. |
-| D0041 | It is a static error if the map contains any property name not recognized as a serialization parameter.
+| D0041 | It is a dynamic error if the map contains any property name not recognized as a serialization parameter.
 
 | Error code | Message    |
 |------------|------------|
