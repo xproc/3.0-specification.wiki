@@ -50,7 +50,6 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0002 | All steps in the same scope must have unique names: it is a static error if two steps with the same name appear in the same scope. |
 | S0003 | It is a static error if any declared input is not connected. |
 | S0004 | It is a static error to declare two or more options on the same step with the same name. |
-|  | It is a static error to include more than one p:with-option with the same option name as part of the same step invocation. |
 | S0005 | It is a static error if the primary output port of any step is not connected. |
 | S0006 | It is a static error if the primary output port has no explicit connection and the last step in the subpipeline does not have a primary output port. |
 |  | It is a static error if the primary output port is unconnected and the last step in the subpipeline does not have a primary output port. |
@@ -110,3 +109,4 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0077 | It is a static error if the value on an attribute of an XProc element does not satisfy the type required for that attribute. |
 | S0078 | When the p:pipe is within an p:output of a compound step, it is a static error if the port identified by the p:pipe is not in the readable ports of the compound step and is not a readable port of a contained step. |
 | S0079 | It is a static error if comments or processing instructions occur as siblings of an element node that would be treated as an implicit inline. |
+| S0080 | It is a static error to include more than one p:with-option with the same option name as part of the same step invocation. |
