@@ -44,6 +44,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0040 | It is a dynamic error if the body is not correctly encoded per the value of the encoding attribute. |
 | D0041 | It is a dynamic error if the map contains any property name not recognized as a serialization parameter. |
 | D0042 | It is a dynamic error if a document arrives on an output port whose content type is not accepted by the output port specification.
+| D0043 | It is a dynamic error if dtd-validate is true and the processor does not support DTD validation.
 
 | Error code | Message    |
 |------------|------------|
