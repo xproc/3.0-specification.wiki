@@ -46,6 +46,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0042 | It is a dynamic error if a document arrives on an output port whose content type is not accepted by the output port specification.
 | D0043 | It is a dynamic error if dtd-validate is true and the processor does not support DTD validation.
 | D0044 | It is a dynamic error if the first argument to the p:document-property function is not a string or QName
+| D0045 | It is a dynamic error if the key in a document properties map is not a QName
 
 | Error code | Message    |
 |------------|------------|
