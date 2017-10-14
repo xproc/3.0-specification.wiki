@@ -114,3 +114,4 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0080 | It is a static error to include more than one p:with-option with the same option name as part of the same step invocation. |
 | S0081 | If @href is specified, it is a static error if p:document, p:pipe, or p:inline appear among the children of this element
 | S0082 | If @pipe is specified, it is a static error if p:document, p:pipe, or p:inline appear among the children of this element
+| S0083 | It is a static error if comments or processing instructions occur as siblings of an element node that would be treated as an implicit inline.
