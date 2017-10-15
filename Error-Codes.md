@@ -50,6 +50,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0046 | It is a dynamic error if the key in a serialization options map is not a QName |
 | D0047 | It is a dynamic error if the value in a serialization options map is not an atomic value |
 | D0048 | It is a dynamic error if the value of the serialization option is not a map |
+| D0049 | It is a dynamic error if the sequence type is not syntactically valid |
 
 | Error code | Message    |
 |------------|------------|
