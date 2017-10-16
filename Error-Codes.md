@@ -45,12 +45,13 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0041 | It is a dynamic error if the map contains any property name not recognized as a serialization parameter. |
 | D0042 | It is a dynamic error if a document arrives on an output port whose content type is not accepted by the output port specification. |
 | D0043 | It is a dynamic error if dtd-validate is true and the processor does not support DTD validation. |
-| D0044 | It is a dynamic error if the first argument to the p:document-property function is not a string or QName |
-| D0045 | It is a dynamic error if the key in a document properties map is not a QName |
-| D0046 | It is a dynamic error if the key in a serialization options map is not a QName |
-| D0047 | It is a dynamic error if the value in a serialization options map is not an atomic value |
-| D0048 | It is a dynamic error if the value of the serialization option is not a map |
-| D0049 | It is a dynamic error if the sequence type is not syntactically valid |
+| D0044 | It is a dynamic error if the first argument to the p:document-property function is not a string or QName .|
+| D0045 | It is a dynamic error if the key in a document properties map is not a QName. |
+| D0046 | It is a dynamic error if the key in a serialization options map is not a QName. |
+| D0047 | It is a dynamic error if the value in a serialization options map is not an atomic value. |
+| D0048 | It is a dynamic error if the value of the serialization option is not a map. |
+| D0049 | It is a dynamic error if the sequence type is not syntactically valid. |
+| D0050 | It is a dynamic error if the XPath expression in an AVT or TVT can not be evaluated. |
 
 | Error code | Message    |
 |------------|------------|
