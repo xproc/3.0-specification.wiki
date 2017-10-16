@@ -113,7 +113,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0072 | It is a static error if an encoding is specified and the content of the p:inline contains any XML markup. |
 | S0073 | It is a static error if any specified name is not the name of an in-scope step. |
 | S0074 | It is a static error if a p:choose has neither a p:when nor a p:otherwise. |
-| S0075 | It is a static error if a p:try does not have exactly one p:group and at least one p:catch. |
+| S0075 | It is a static error if a p:try does not have exactly one p:group and at least one p:catch or exactly one p:finally. |
 | S0076 | It is a static error if there are any loops in the connections between steps and variables: no step can refer to a variable if there is any sequence of connections from that step that leads back to the input that provides the context node for the expression that defines the value of the variable. |
 | S0077 | It is a static error if the value on an attribute of an XProc element does not satisfy the type required for that attribute. |
 | S0078 | When the p:pipe is within an p:output of a compound step, it is a static error if the port identified by the p:pipe is not in the readable ports of the compound step and is not a readable port of a contained step. |
