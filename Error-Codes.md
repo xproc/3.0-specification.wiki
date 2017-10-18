@@ -122,3 +122,4 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0081 | If @href is specified, it is a static error if p:document, p:pipe, or p:inline appear among the children of this element
 | S0082 | If @pipe is specified, it is a static error if p:document, p:pipe, or p:inline appear among the children of this element
 | S0083 | It is a static error if comments or processing instructions occur as siblings of an element node that would be treated as an implicit inline.
+| S0084 | It is a static error if a p:document within a p:input is an attribute value template.
