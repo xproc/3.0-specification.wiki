@@ -65,6 +65,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0073 | It is a dynamic error if the c:data element does not have a content-type attribute. |
 | C0074 | It is a dynamic error if the content-type is supplied and is not the same as the content-type specified on the c:data element. |
 | C0075 | In all cases except when the input document is a c:data element, it is a dynamic error if the content-type is not supplied. |
+| C0076 | It is a dynamic error if the media types of the documents supplied are incompatible with the specified comparison method |
 
 ## Dynamic errors
 
