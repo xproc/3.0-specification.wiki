@@ -1,8 +1,72 @@
-This page summarizes the error codes used in the XProc specifications. If you add a new error code, add it to this list first.
+This page summarizes the error codes used in the XProc specifications. If you add a new error code, add it to the appropriate list first.
+
+## Step errors
 
 | Error code | Message    |
 |------------|------------|
+| C0002 | It is a dynamic error if the value starts with the string “--”. |
+| C0003 | It is a dynamic error if a username or password is specified without specifying an auth-method, if the requested auth-method isn't supported, or the authentication challenge contains an authentication method that isn't supported. |
+| C0004 | It is a dynamic error if the status-only attribute has the value true and the detailed attribute does not have the value true. |
+| C0005 | It is a dynamic error if the request contains a c:body or c:multipart but the method does not allow for an entity body being sent with the request. |
+| C0006 | It is a dynamic error if the method is not specified on a c:request. |
+| C0010 | It is a dynamic error if an encoding of base64 is specified and the character set is not specified or if the specified character set is not supported by the implementation. |
+| C0012 | It is a dynamic error if the contents of the directory path are not available to the step due to access restrictions in the environment in which the pipeline is run. |
+| C0013 | It is a dynamic error if the pattern matches a processing instruction and the new name has a non-null namespace. |
+| C0014 | It is a dynamic error if the XML namespace (http://www.w3.org/XML/1998/namespace) or the XMLNS namespace (http://www.w3.org/2000/xmlns/) is the value of either the from option or the to option. |
+| C0017 | It is a dynamic error if the absolute path does not identify a directory. |
+| C0019 | It is a dynamic error if the documents are not equal, and the value of the fail-if-not-equal option is true. |
+| C0020 | It is a dynamic error if the the user specifies a value or values that are inconsistent with each other or with the requirements of the step or protocol. |
+| C0022 | it is a dynamic error if the content of the c:body element does not consist of exactly one element, optionally preceded and/or followed by any number of processing instructions, comments or whitespace characters |
 | C0023 | It is a dynamic error if a select expression or match pattern returns a node type that is not allowed by the step. |
+|  | It is a dynamic error if that expression matches anything other than element nodes. |
+|  | It is a dynamic error if that pattern matches anything other than element nodes. |
+|  | It is a dynamic error if that pattern matches anything other than element, text, processing-instruction, or comment nodes. |
+|  | It is a dynamic error if the match pattern matches a node which is not an element. |
+|  | It is a dynamic error if the pattern matches anything other than document, element, text, processing instruction, and comment nodes. |
+|  | It is a dynamic error if the pattern matches anything other than element or attribute nodes. |
+|  | It is a dynamic error if the pattern matches anything other than element, attribute or processing instruction nodes. |
+| C0025 | It is a dynamic error if the match pattern matches anything other than an element node and the value of the position option is “first-child” or “last-child”. |
+| C0026 | It is a dynamic error if any XPath expression makes reference to the context node, size, or position when the context item is undefined. |
+| C0028 | it is a dynamic error if the content of the c:body element does not consist entirely of characters |
+| C0029 | It is a dynamic error if an XInclude error occurs during processing. |
+| C0030 | It is a dynamic error if the override-content-type value cannot be used (e.g. text/plain to override image/png). |
+| C0033 | It is a dynamic error if the command cannot be run. |
+| C0034 | It is a dynamic error if the current working directory cannot be changed to the value of the cwd option. |
+| C0035 | It is a dynamic error to specify both result-is-xml and wrap-result-lines. |
+| C0036 | It is a dynamic error if the requested hash algorithm is not one that the processor understands or if the value or parameters are not appropriate for that algorithm. |
+| C0037 | It is a dynamic error if the value provided is not a properly x-www-form-urlencoded value. |
+| C0038 | It is a dynamic error if the specified version is not available. |
+| C0039 | It is a dynamic error if a sequence of documents (including an empty sequence) is provided to an XSLT 1.0 step. |
+| C0040 | It is a dynamic error if the document element of the document that arrives on the source port is not c:request. |
+| C0050 | It is a dynamic error if the URI scheme is not supported or the step cannot store to the specified location. |
+| C0051 | It is a dynamic error if the content-type specified is not supported by the implementation. |
+| C0052 | It is a dynamic error if the encoding specified is not supported by the implementation. |
+| C0053 | It is a dynamic error if the assert-valid option is true and the input document is not valid. |
+| C0054 | It is a dynamic error if the assert-valid option is true and any Schematron assertions fail. |
+| C0055 | It is a dynamic error if the implementation does not support the specified mode. |
+| C0056 | It is a dynamic error if the specified initial mode or named template cannot be applied to the specified stylesheet. |
+| C0057 | It is a dynamic error if the sequence that results from evaluating the XQuery contains items other than documents and elements. |
+| C0058 | It is a dynamic error if the all and relative options are both true. |
+| C0059 | It is a dynamic error if the QName value in the attribute-name option uses the prefix “xmlns” or any other prefix that resolves to the namespace name http://www.w3.org/2000/xmlns/. |
+| C0060 | It is a dynamic error if the processor does not support the specified version of the UUID algorithm. |
+| C0061 | It is a dynamic error if the name of any encoded parameter name is not a valid xs:NCName. |
+| C0062 | It is a dynamic error if the match option matches a namespace node. |
+| C0063 | It is a dynamic error if the path-separator option is specified and is not exactly one character long. |
+| C0064 | It is a dynamic error if the exit code from the command is greater than the specified failure-threshold value. |
+| C0066 | It is a dynamic error if the arg-separator option is specified and is not exactly one character long. |
+| C0067 | It is a dynamic error if the parser reaches the end of the unit of content and it is not in regular-mode. |
+|  | It is a dynamic error to encounter a single closing curly brace “}” that is not immediately followed by another closing curly brace. |
+|  | It is a dynamic error to encounter an opening curly brace “{”. |
+| C0068 | It is a dynamic error if more than one document appears on the source port. |
+| C0069 | It is a dynamic error if the properties map contains a key equal to the string “content-type”. |
+| C0070 | It is a dynamic error if the supplied content-type is not a valid media type of the form “type/subtype+ext”. |
+| C0071 | It is a dynamic error if the p:cast-content-type step cannot perform the requested cast. |
+| C0072 | It is a dynamic error if the c:data contains content is not a valid base64 string. |
+| C0073 | It is a dynamic error if the c:data element does not have a content-type attribute. |
+| C0074 | It is a dynamic error if the content-type is supplied and is not the same as the content-type specified on the c:data element. |
+| C0075 | In all cases except when the input document is a c:data element, it is a dynamic error if the content-type is not supplied. |
+
+## Dynamic errors
 
 | Error code | Message    |
 |------------|------------|
@@ -54,6 +118,8 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0050 | It is a dynamic error if the XPath expression in an AVT or TVT can not be evaluated. |
 | D0051 | It is a dynamic error if the XPath expression in an AVT or TVT evaluates to something to other than a sequence containing atomic values or nodes. |
 | D0052 | It is a dynamic error if the XPath expression in a TVT evaluates to an attribute and either the parent is not an element or the attribute has a preceding sibling, that it not an attribute. |
+
+## Static errors
 
 | Error code | Message    |
 |------------|------------|
