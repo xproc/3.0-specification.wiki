@@ -120,6 +120,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0050 | It is a dynamic error if the XPath expression in an AVT or TVT can not be evaluated. |
 | D0051 | It is a dynamic error if the XPath expression in an AVT or TVT evaluates to something to other than a sequence containing atomic values or nodes. |
 | D0052 | It is a dynamic error if the XPath expression in a TVT evaluates to an attribute and either the parent is not an element or the attribute has a preceding sibling, that it not an attribute. |
+| D0053 | It is a dynamic error if a step runs for longer than its p:timeout limit |
 
 ## Static errors
 
