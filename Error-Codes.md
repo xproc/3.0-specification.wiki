@@ -52,7 +52,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0048 | It is a dynamic error if the value of the serialization option is not a map. |
 | D0049 | It is a dynamic error if the sequence type is not syntactically valid. |
 | D0050 | It is a dynamic error if the XPath expression in an AVT or TVT can not be evaluated. |
-| D0051 | It is a dynamic error if the XPath expression in an AVT or TVT evaluates to something other than an atomic value or a node. |
+| D0051 | It is a dynamic error if the XPath expression in an AVT or TVT evaluates to something to other than a sequence containing atomic values or nodes. |
 | D0052 | It is a dynamic error if the XPath expression in a TVT evaluates to an attribute and either the parent is not an element or the attribute has a preceding sibling, that it not an attribute. |
 
 | Error code | Message    |
