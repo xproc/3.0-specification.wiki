@@ -67,7 +67,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0075 | In all cases except when the input document is a c:data element, it is a dynamic error if the content-type is not supplied. |
 | C0076 | It is a dynamic error if the comparison method specified in p:compare is not supported by the implementation |
 | C0077 | It is a dynamic error if the media types of the documents supplied are incompatible with the specified comparison method |
-| C0078 | Reserved for: Timeout on p:http-request (if we agree to do this) |
+| C0078 | It is a dynamic error if fail-on-timeout is specified as true and a value is given for timeout and the http-request is not finished in the time specified by timeout. |
 
 ## Dynamic errors
 
