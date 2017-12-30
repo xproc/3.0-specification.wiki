@@ -196,3 +196,4 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0083 | **Double error: See S0079** It is a static error if comments or processing instructions occur as siblings of an element node that would be treated as an implicit inline.
 | S0084 | It is a static error if a @href on p:document within a p:with-input is an attribute value template.
 | S0085 | It is a static error if a p:with-input has @href and @pipe.
+| S0086 | It is a static error to provide more than one p:with-input for the same port.
