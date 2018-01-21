@@ -197,3 +197,4 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0084 | It is a static error if a @href on p:document within a p:with-input is an attribute value template.
 | S0085 | It is a static error if a p:with-input has @href and @pipe.
 | S0086 | It is a static error to provide more than one p:with-input for the same port.
+| S0087 | It is a static error if the name attribute on p:option or p:variable has a prefix which is not bound to a namespace.
