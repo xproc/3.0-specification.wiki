@@ -27,6 +27,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 |  | It is a dynamic error if the pattern matches anything other than element, attribute or processing instruction nodes. |
 | C0025 | It is a dynamic error if the match pattern matches anything other than an element node and the value of the position option is “first-child” or “last-child”. |
 | C0026 | It is a dynamic error if any XPath expression makes reference to the context node, size, or position when the context item is undefined. |
+| C0027 | It is a dynamic error if a DTD validation is performed and the document is not valid. |
 | C0028 | it is a dynamic error if the content of the c:body element does not consist entirely of characters |
 | C0029 | It is a dynamic error if an XInclude error occurs during processing. |
 | C0030 | It is a dynamic error if the override-content-type value cannot be used (e.g. text/plain to override image/png). |
