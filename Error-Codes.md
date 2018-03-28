@@ -123,6 +123,9 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0051 | It is a dynamic error if the XPath expression in an AVT or TVT evaluates to something to other than a sequence containing atomic values or nodes. |
 | D0052 | It is a dynamic error if the XPath expression in a TVT evaluates to an attribute and either the parent is not an element or the attribute has a preceding sibling, that it not an attribute. |
 | D0053 | It is a dynamic error if a step runs for longer than its p:timeout limit |
+| D0054 | It is a dynamic error if an encoding is specified and the content type is an XML media type. |
+| D0055 | It is a dynamic error if the content type value specifies a character set and the encoding attribute is absent. |
+| D0056 | It is a dynamic error if an encoding is specified and the content of the p:inline contains any XML markup. |
 
 ## Static errors
 
@@ -181,9 +184,9 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0067 | It is a static error if the step attribute is not specified, and there is no default readable port. It is a static error if the port attribute is not specified, and the step identified has no primary output port. |
 | S0068 | It is a static error if the port attribute is not specified, and the step identified has no primary output port. |
 | S0069 | It is a static error if the encoding specified is not supported by the implementation. |
-| S0070 | It is a static error if an encoding is specified and the content type is an XML media type. |
-| S0071 | It is a static error if the content type value specifies a character set and the encoding attribute is absent. |
-| S0072 | It is a static error if an encoding is specified and the content of the p:inline contains any XML markup. |
+| S0070 |  |
+| S0071 |  |
+| S0072 |  |
 | S0073 | It is a static error if any specified name is not the name of an in-scope step. |
 | S0074 | It is a static error if a p:choose has neither a p:when nor a p:otherwise. |
 | S0075 | It is a static error if a p:try does not have exactly one p:group and at least one p:catch or exactly one p:finally. |
