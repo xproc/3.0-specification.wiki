@@ -109,7 +109,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0036 | It is a dynamic error if the computed value does not match the specified sequence type. |
 | D0037 | It is a dynamic error if any of the c:param elements are invalid. |
 | D0038 | It is a dynamic error if an input document arrives on a port and it does not match the allowed media types. |
-| D0039 | |
+| D0039 | It is a dynamic error if the encoding attribute is present and content type value specifies a character set that is not supported by the implementation.|
 | D0040 | It is a dynamic error if the body is not correctly encoded per the value of the encoding attribute. |
 | D0041 | It is a dynamic error if the map contains any property name not recognized as a serialization parameter. |
 | D0042 | It is a dynamic error if a document arrives on an output port whose content type is not accepted by the output port specification. |
