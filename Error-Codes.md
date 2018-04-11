@@ -119,7 +119,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0046 | It is a dynamic error if the key in a serialization options map is not a QName. |
 | D0047 | It is a dynamic error if the value in a serialization options map is not an atomic value. |
 | D0048 | It is a dynamic error if the value of the serialization option is not a map. |
-| D0049 |  |
+| D0049 | It is a dynamic error if the sequence type is not syntactically valid. |
 | D0050 | It is a dynamic error if the XPath expression in an AVT or TVT can not be evaluated. |
 | D0051 | It is a dynamic error if the XPath expression in an AVT or TVT evaluates to something to other than a sequence containing atomic values or nodes. |
 | D0052 | It is a dynamic error if the XPath expression in a TVT evaluates to an attribute and either the parent is not an element or the attribute has a preceding sibling, that it not an attribute. |
@@ -199,7 +199,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0081 | If @href is specified, it is a static error if p:document, p:pipe, or p:inline appear among the children of this element |
 | S0082 | If @pipe is specified, it is a static error if p:document, p:pipe, or p:inline appear among the children of this element |
 | S0083 | **Double error: See S0079** It is a static error if comments or processing instructions occur as siblings of an element node that would be treated as an implicit inline. |
-| S0084 | It is a static error if the sequence type is not syntactically valid. |
+| S0084 |  |
 | S0085 | It is a static error if a p:with-input has @href and @pipe. |
 | S0086 | It is a static error to provide more than one p:with-input for the same port. |
 | S0087 | It is a static error if the name attribute on p:option or p:variable has a prefix which is not bound to a namespace.
