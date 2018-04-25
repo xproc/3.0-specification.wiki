@@ -74,7 +74,6 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 
 | Error code | Message    |
 |------------|------------|
-| D0001 | It is a dynamic error if the select expression on p:input or p:with-input selects anything that is not a node. |
 | D0004 | It is a dynamic error if no subpipeline is selected by the p:choose and no default is provided. |
 | D0005 | If the collection attribute is not specified, or if its value is false, it is a dynamic error if more than one document appears on the connection for the p:if test expression. |
 |  | If the collection attribute is not specified, or if its value is false, it is a dynamic error if more than one document appears on the connection for the p:when test expression. |
@@ -91,7 +90,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0013 | It is a dynamic error if the specified namespace bindings are inconsistent; that is, if the same prefix is bound to two different namespace names. |
 | D0014 | It is a dynamic error for any unqualified attribute names other than “name”, “namespace”, or “value” to appear on a c:param element. |
 | D0015 | It is a dynamic error if a QName is specified and it cannot be resolved with the in-scope namespace declarations. |
-| D0016 | This error is obsolete and not mentioned in the specs as per 2018-01-15. It is a dynamic error if the select expression on a p:input or p:with-input returns atomic values or anything other than element or document nodes (or an empty sequence). |
+| D0016 | It is a dynamic error if the select expression on a p:input or p:with-input returns anything other than nodes (or an empty sequence). |
 | D0017 | It is a dynamic error if the running pipeline attempts to invoke a step which the processor does not know how to perform. |
 | D0018 | It is a dynamic error if the c:parameter-set parameter list contains any elements other than c:param. |
 | D0019 | It is a dynamic error if any option value does not satisfy the type required for that option. |
