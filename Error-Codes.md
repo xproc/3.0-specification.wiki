@@ -74,6 +74,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 
 | Error code | Message    |
 |------------|------------|
+| D0001 | It is a dynamic error if the select expression on p:input or p:with-input selects anything that is not a node. |
 | D0004 | It is a dynamic error if no subpipeline is selected by the p:choose and no default is provided. |
 | D0005 | If the collection attribute is not specified, or if its value is false, it is a dynamic error if more than one document appears on the connection for the p:if test expression. |
 |  | If the collection attribute is not specified, or if its value is false, it is a dynamic error if more than one document appears on the connection for the p:when test expression. |
