@@ -132,6 +132,8 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0058 | It is a dynamic error if the parameter duplicates is reject and the value of loaded content contains a JSON object with duplicate keys. |
 | D0059 | It is a dynamic error if the parameter map contains an entry whose key is defined in the specification of fn:parse-json and whose value is not valid for that key, or if it contains an entry with the key fallback when the parameter escape with true() is also present. |
 | D0060 | It is a dynamic error if the content-type specifies an encoding, which is not supported by the processor. |
+| D0061 | It is a dynamic error if a string key cannot be converted into a QName. |
+| D0062 | It is a dynamic error if content-type is specified and document-properties has an entry for "content-type". |
 
 ## Static errors
 
