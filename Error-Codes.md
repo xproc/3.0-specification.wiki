@@ -134,7 +134,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0060 | It is a dynamic error if the content-type specifies an encoding, which is not supported by the processor. |
 | D0061 | It is a dynamic error if a string key cannot be converted into a QName. |
 | D0062 | It is a dynamic error if the `document-properties` map contains a `content-type` key and that key has a value that differs from the statically determined content type. |
-| D0063 | It is a dynamic error if the `p:inline` contains any XML markup and has a statically determined content type that is not an XML media type. |
+| D0063 | It is a dynamic error if the `p:inline` contains any XML markup and has a content type that is not an XML media type. |
 
 
 ## Static errors
