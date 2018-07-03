@@ -70,6 +70,9 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0077 | It is a dynamic error if the media types of the documents supplied are incompatible with the specified comparison method |
 | C0078 | It is a dynamic error if fail-on-timeout is specified as true and a value is given for timeout and the http-request is not finished in the time specified by timeout. |
 | C0079 | It is a dynamic error if the parameters map on p:cast-content-type contains an entry whose key is defined by the implementation and whose value is not valid for that key. |
+| C0080 | It is a dynamic error if the pipeline input to the p:run step is not a valid pipeline. |
+| C0081 | It is a dynamic error if the pipeline has inputs that are not specified on the p:run step. |
+| C0082 | It is a dynamic error if the pipeline has required options that are not specified on the p:run step. |
 
 ## Dynamic errors
 
