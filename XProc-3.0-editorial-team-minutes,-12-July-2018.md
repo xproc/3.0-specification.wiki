@@ -41,9 +41,11 @@ in order to import variables.
 
 After some consideration, the new content model of p:declare-step will be:
 
+```
   (p:import-functions|p:import)*,
   (p:input | p:output | p:option | p:variable)*,
   (p:declare-step*, subpipeline)?
+```
 
 It’s an error if two imported libraries define the same exported variable
 just like it’s an error if they define the same step-type.
