@@ -218,4 +218,5 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0088 | It is a static error if the `encoding` attribute is specified and `expand-text` is true. |
 | S0089 | It is a static error if a `p:empty` binding appears as a sibling of any other binding. |
 | S0090 | It is a static error if the value of the pipe attribute is syntactically invalid.
-| S0091 | It is a static error if a variable or option that occurs before the subpipeline is not declare static.
+| S0091 | It is a static error if a variable or option that occurs before the subpipeline is not declared static.
+| S0092 | It is a static error if a `p:with-option` refers to an option that is declared static.
