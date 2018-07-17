@@ -222,4 +222,6 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0092 | It is a static error if a `p:with-option` refers to an option that is declared static.
 | S0093 | It is a static error if a `p:option` is declared as static but does not have a `select` attribute.
 | S0094 | It is a static error if a `p:variable` does not have a `select` attribute.
+| S0095 | It is a static error if a `p:option` is neither required nor specifies a default value.
+
 
