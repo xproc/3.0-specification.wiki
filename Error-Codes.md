@@ -211,7 +211,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0081 | If @href is specified, it is a static error if p:document, p:pipe, or p:inline appear among the children of this element |
 | S0082 | If @pipe is specified, it is a static error if p:document, p:pipe, or p:inline appear among the children of this element |
 | S0083 | **Double error: See S0079** It is a static error if comments or processing instructions occur as siblings of an element node that would be treated as an implicit inline. |
-| S0084 |  |
+| S0084 | It is a sttaic error if the `p:expand-text` attribute occurs on any element in the XProc namespace |
 | S0085 | It is a static error if a p:with-input has @href and @pipe. |
 | S0086 | It is a static error to provide more than one p:with-input for the same port. |
 | S0087 | It is a static error if the name attribute on p:option or p:variable has a prefix which is not bound to a namespace. |
