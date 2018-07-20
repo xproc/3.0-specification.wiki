@@ -197,7 +197,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0067 | It is a static error if the step attribute is not specified, and there is no default readable port. It is a static error if the port attribute is not specified, and the step identified has no primary output port. |
 | S0068 | It is a static error if the port attribute is not specified, and the step identified has no primary output port. |
 | S0069 | It is a static error if the encoding specified is not supported by the implementation. |
-| S0070 |  |
+| S0070 | It is a static error if the URI is not a valid `xs:anyURI` |
 | S0071 |  |
 | S0072 |  |
 | S0073 | It is a static error if any specified name is not the name of an in-scope step. |
@@ -217,9 +217,9 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0087 | It is a static error if the name attribute on p:option or p:variable has a prefix which is not bound to a namespace. |
 | S0088 | It is a static error if the `encoding` attribute is specified and `expand-text` is true. |
 | S0089 | It is a static error if a `p:empty` binding appears as a sibling of any other binding. |
-| S0090 | It is a static error if the value of the pipe attribute is syntactically invalid.
-| S0091 | It is a static error if a variable or option that occurs before the subpipeline is not declared static.
-| S0092 | It is a static error if a `p:with-option` refers to an option that is declared static.
-| S0093 | 
-| S0094 | It is a static error if a `p:variable` does not have a `select` attribute.
-| S0095 | It is a static error if a `p:option` is declared as required and static.
+| S0090 | It is a static error if the value of the pipe attribute is syntactically invalid. |
+| S0091 | It is a static error if a variable or option that occurs before the subpipeline is not declared static. |
+| S0092 | It is a static error if a `p:with-option` refers to an option that is declared static. |
+| S0093 | |
+| S0094 | It is a static error if a `p:variable` does not have a `select` attribute. |
+| S0095 | It is a static error if a `p:option` is declared as required and static. |
