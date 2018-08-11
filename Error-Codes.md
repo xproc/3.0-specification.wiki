@@ -223,4 +223,5 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0093 | |
 | S0094 | It is a static error if a `p:variable` does not have a `select` attribute. |
 | S0095 | It is a static error if a `p:option` is declared as required and static. |
-| S0096 | It is a static error if the sequence type is not syntactically valid.
+| S0096 | It is a static error if the sequence type is not syntactically valid. |
+| S0097 | It is a static error if the select expression can not be evaluted because it is no valid XPath expression or makes reference to the context node, size, or position.
