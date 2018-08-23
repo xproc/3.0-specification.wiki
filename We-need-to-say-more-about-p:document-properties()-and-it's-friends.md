@@ -74,5 +74,32 @@ And: Some document properties will be lost, even for XML document. The specs cur
 * I think it is obvious, that we need to say more in the specs to make users understand `p:document-properties()` and it's friend and to make sure, implementers will do the right thing.
 * We have to decide if we want the document properties associated with an XProc document to travel magically with the (XDM) representation also associated with this document. As I some, this can be implemented (currently). But I find this concept difficult to explain: If they travel, `$var` in the above example is _not really_ an XDM document-node(), but it is an XDM document-node() with some magic sparkle on it, so `p:document-property($var)` will return the right thing.
 
+Honestly, I am not sure, the magic is worth it: I could live with functions without parameter:
+````
+p:document-properties() as map(xs:QName,item()*)
+````
+saying that this function will return the document properties associated with the context item of the expression. In XProc the context item of an XPath expression is an XProc document (representation/document-properties), so no magic has to be done. The only setback, I see so far, is that this
+````
+<p:load href="some-url" />
+<p:variable name="representation" select="."/>
+<p:variable name="properties" select="p:document-properties($representation)" />
+````
+will not work anymore, because the function call in the second `p:variable` is not allowed (no parameter any more!) But the workaround is easy:
+````
+<p:load href="some-url" name="loader"/>
+<p:variable name="representation" select="."/>
+<p:variable name="properties" select="p:document-properties() pipe='@loader'" />
+````
+will do the expected thing.
+# Last thought:
+Something, which occurred to me just last week, is that we __could__ express the concept of an XProc document (as pair of representation and properties) solely using XDM ontology: Since the representation for any content-type can be an XDM item and the properties are a map (an XDM item again), we could understand an XProc document as an array with two entries: representation and properties. If we __would__ follow this line of thought, we could get rid of the `p:dodument-properties()` function by just saying, that the XProc processor exposes every document as an array (or a map, if you would like this better) to XPath:
+````
+<p:variable name="representation" select=".(1)" />
+<p:variable name="properties" select=".(2)" />
+````
+But for this kind of change is it IMHO to late and it would require all XProc authors coming from version 1.0 to rethink their XPath expressions.
 
 Note: I made the case for `p:document-properties-document()` here, but I think the arguments given also apply to `p:document-properties()` (returning a map) and `p:document-property()` (returning an entry of the map).
+***
+Any questions, objections, comments welcome.
+***
