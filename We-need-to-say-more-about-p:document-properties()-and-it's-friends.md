@@ -71,5 +71,8 @@ If we answer "no", we will get the same asymmetry we had above for the "loading"
 And: Some document properties will be lost, even for XML document. The specs currently mention only two instances of document-properties: the content-type and the base-uri. But this is not the complete story as a pipeline author could attach any key-value-pair she likes using the step `p:set-properties`. Without magic there is no way to reconstruct the author set key/-value in `p:document-properties-document($a)`.
 
 # What to make of this?
+* I think it is obvious, that we need to say more in the specs to make users understand `p:document-properties()` and it's friend and to make sure, implementers will do the right thing.
+* We have to decide if we want the document properties associated with an XProc document to travel magically with the (XDM) representation also associated with this document. As I some, this can be implemented (currently). But I find this concept difficult to explain: If they travel, `$var` in the above example is _not really_ an XDM document-node(), but it is an XDM document-node() with some magic sparkle on it, so `p:document-property($var)` will return the right thing.
+
 
 Note: I made the case for `p:document-properties-document()` here, but I think the arguments given also apply to `p:document-properties()` (returning a map) and `p:document-property()` (returning an entry of the map).
