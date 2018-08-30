@@ -89,7 +89,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 |  | It is a dynamic error if a sequence of more than one document appears on the connection for a p:with-option. |
 | D0009 | It is a dynamic error if the element attribute on p:namespaces is specified and it does not identify a single element node. |
 | D0010 | It is a dynamic error if the match expression on p:viewport does not match an element or document. |
-| D0011 | It is a dynamic error if the resource referenced by a p:document element does not exist, cannot be accessed, or has an XML content type and is not a well-formed XML document. |
+| D0011 | It is a dynamic error if the resource referenced by a p:document element does not exist. |
 | D0012 | It is a dynamic error if any attempt is made to dereference a URI where the scheme of the URI reference is not supported. |
 | D0013 | It is a dynamic error if the specified namespace bindings are inconsistent; that is, if the same prefix is bound to two different namespace names. |
 | D0014 | It is a dynamic error for any unqualified attribute names other than “name”, “namespace”, or “value” to appear on a c:param element. |
@@ -123,7 +123,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0046 | It is a dynamic error if the key in a serialization options map is not a QName. |
 | D0047 | It is a dynamic error if the value in a serialization options map is not an atomic value. |
 | D0048 | It is a dynamic error if the value of the serialization option is not a map. |
-| D0049 |  |
+| D0049 | It is a dynamic error if the loaded content is not a well-formed XML document |
 | D0050 | It is a dynamic error if the XPath expression in an AVT or TVT can not be evaluated. |
 | D0051 | It is a dynamic error if the XPath expression in an AVT or TVT evaluates to something to other than a sequence containing atomic values or nodes. |
 | D0052 | It is a dynamic error if the XPath expression in a TVT evaluates to an attribute and either the parent is not an element or the attribute has a preceding sibling, that it not an attribute. |
