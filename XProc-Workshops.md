@@ -1,4 +1,4 @@
-The XProc editorial team organizes several workshops a year to address open issues in the specification and other issues related to XProc 3.0. Mostly, we try to colocate them with XML conferences.
+The XProc editorial team organizes several workshops a year to address open issues in the specification and other topics related to XProc 3.0. Mostly, we try to colocate them with XML conferences.
 
 ## Future workshops
 
