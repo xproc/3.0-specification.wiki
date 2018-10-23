@@ -2,7 +2,7 @@ The XProc editorial team organizes several workshops a year to address open issu
 
 ## Future workshops
 
-The [next workshop](https://github.com/xproc/Workshop-2019-02) will be colocated with [XML Prague](https://xmlprague.cz) in February, 2019.
+The [next workshop](https://github.com/xproc/Workshop-2019-02) will be colocated with [XML Prague](http://xmlprague.cz) in February, 2019.
 
 ## Past workshops
 
