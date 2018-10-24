@@ -142,6 +142,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0065 | It is a dynamic error if the context item for a value template is a sequence of more than one item. |
 | D0066 | It is a dynamic error if an instance of xs:QName is provided and the value of the prefix supplying option and the namespace supplying option are not both empty sequences. |
 | D0067 | It is a dynamic error to specify a namespace using the namespace supplying option if the Q{} syntax is used. |
+| D0068 | It is a dynamic error if the supplied value is neither an instance of xs:QName nor an instance of xs:string. |
 
 
 ## Static errors
