@@ -140,6 +140,9 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0063 | It is a dynamic error if the `p:inline` contains any XML markup and has a content type that is not an XML media type. |
 | D0064 | It is a dynamic error if the value of the `href` attribute on a `p:document` is not a valid `xs:anyURI` |
 | D0065 | It is a dynamic error if the context item for a value template is a sequence of more than one item. |
+| D0066 | It is a dynamic error if an instance of xs:QName is provided and the value of the prefix supplying option and the namespace supplying option are not both empty sequences. |
+| D0067 | It is a dynamic error to specify a namespace using the namespace supplying option if the Q{} syntax is used. |
+
 
 ## Static errors
 
