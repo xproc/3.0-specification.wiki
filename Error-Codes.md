@@ -143,6 +143,8 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0066 | It is a dynamic error if an instance of xs:QName is provided and the value of the prefix supplying option and the namespace supplying option are not both empty sequences. |
 | D0067 | It is a dynamic error to specify a namespace using the namespace supplying option if the Q{} syntax is used. |
 | D0068 | It is a dynamic error if the supplied value is neither an instance of xs:QName nor an instance of xs:string. |
+| D0069 | It is a dynamic error if the lexical value of the specified name contains a colon and the prefix is not bound to a namespace URI. |
+| D0070 | It is a dynamic error if a prefix suggestion is supplied, but no namespace URI is provided. |
 
 
 ## Static errors
