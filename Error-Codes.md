@@ -217,7 +217,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0080 | It is a static error to include more than one p:with-option with the same option name as part of the same step invocation. |
 | S0081 | If @href is specified, it is a static error if p:document, p:pipe, or p:inline appear among the children of this element |
 | S0082 | If @pipe is specified, it is a static error if p:document, p:pipe, or p:inline appear among the children of this element |
-| S0083 |  |
+| S0083 | It is a static error if the value of the code attribute is not a whitespace separated list of QNames. |
 | S0084 | It is a static error if the `p:expand-text` attribute occurs on any element in the XProc namespace |
 | S0085 | It is a static error if a p:with-input has @href and @pipe. |
 | S0086 | It is a static error to provide more than one p:with-input for the same port. |
