@@ -231,5 +231,5 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0094 | It is a static error if a `p:variable` does not have a `select` attribute. |
 | S0095 | It is a static error if a `p:option` is declared as required and static. |
 | S0096 | It is a static error if the sequence type is not syntactically valid. |
-| S0097 |  |
+| S0097 | It is a static error if an attribute in the XProc namespace appears on an element in the XProc namespace. |
 | S0098 | It is a static error if a variable is declared as static and the p:variable has `pipe` attribute or `p:pipe` children. 
