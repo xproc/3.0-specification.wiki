@@ -222,7 +222,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0085 | It is a static error if a p:with-input has @href and @pipe. |
 | S0086 | It is a static error to provide more than one p:with-input for the same port. |
 | S0087 | It is a static error if the name attribute on p:option or p:variable has a prefix which is not bound to a namespace. |
-| S0088 | |
+| S0088 | It is a static error if a variable or option declaration shadows a preceding static variable or option. |
 | S0089 | It is a static error if a `p:empty` binding appears as a sibling of any other binding. |
 | S0090 | It is a static error if the value of the pipe attribute is syntactically invalid. |
 | S0091 | It is a static error if a variable or option that occurs before the subpipeline is not declared static. |
