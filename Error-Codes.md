@@ -235,3 +235,4 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0099 | It is a static error @step or @port are not valid instances of NCName. |
 | S0100 | It is a static error if the pipeline document does not conform to the grammar for pipeline documents |
 | S0101 | It is a static error if the values list is not an XPath sequence of atomic values |
+| S0102 | It is a static error if alternative subpipelines have different primary output ports |
