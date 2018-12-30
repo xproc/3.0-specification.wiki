@@ -110,7 +110,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0034 | On steps which allow independent specification of a namespace and a name, it is a dynamic error to specify a new namespace or prefix if the lexical value of the specified name contains a colon. |
 | D0035 | It is a dynamic error if the element (or document element) passed to p:make-map is not a c:param-set element. |
 | D0036 | It is a dynamic error if the supplied value of a variable or option cannot be converted to the required type. |
-| D0037 | It is a dynamic error if any of the c:param elements are invalid. |
+| D0037 |  |
 | D0038 | It is a dynamic error if an input document arrives on a port and it does not match the allowed media types. |
 | D0039 | It is a dynamic error if the encoding attribute is present and content type value specifies a character set that is not supported by the implementation.|
 | D0040 | It is a dynamic error if the body is not correctly encoded per the value of the encoding attribute. |
