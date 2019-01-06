@@ -78,6 +78,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0085 | It is a dynamic error for any unqualified attribute names other than “name”, “namespace”, or “value” to appear on a c:param element. |
 | C0086 | It is a dynamic error for any unqualified attribute names to appear on a c:param-set element. |
 | C0087 | It is a dynamic error if the namespace attribute is not specified, the name contains a colon, and the specified prefix is not in the in-scope namespace bindings. |
+| C0088 | It is a dynamic error if the c:param element has a value attribute and is not empty. |
 
 ## Dynamic errors
 
