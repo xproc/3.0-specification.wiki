@@ -73,7 +73,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0080 | It is a dynamic error if the pipeline input to the p:run step is not a valid pipeline. |
 | C0081 | It is a dynamic error if the pipeline has inputs that are not specified on the p:run step. |
 | C0082 | It is a dynamic error if the pipeline has required options that are not specified on the p:run step. |
-| C0083 | It is a dynamic error if the namespace attribute is specified, the name contains a colon, and the specified namespace is not the same as the in-scope namespace binding for the specified prefix.|
+| C0083 | It is a dynamic error if the name contains a colon.|
 | C0084 | It is a dynamic error if the parameter list contains any elements other than c:param. |
 | C0085 | It is a dynamic error for any unqualified attribute names other than “name”, “namespace”, or “value” to appear on a c:param element. |
 | C0086 | It is a dynamic error for any unqualified attribute names to appear on a c:param-set element. |
