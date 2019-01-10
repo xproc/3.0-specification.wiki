@@ -246,4 +246,5 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0103 | It is a static error if the URI of a p:import-functions element cannot be retrieved or if, once retrieved, it points to a library that the processor cannot import. |
 | S0104 | It is a static error if the processor cannot load the function library. |
 | S0105 | It is a static error if a function imported from a library matches a function already known to the processor |
+| S0106 | It is a static error if the processor detects an error in the imported library. |
 
