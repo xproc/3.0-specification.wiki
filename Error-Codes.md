@@ -244,4 +244,5 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0101 | It is a static error if the values list is not an XPath sequence of atomic values |
 | S0102 | It is a static error if alternative subpipelines have different primary output ports |
 | S0103 | It is a static error if the URI of a p:import-functions element cannot be retrieved or if, once retrieved, it points to a library that the processor cannot import. |
+| S0104 | It is a static error if the processor cannot load the function library. |
 
