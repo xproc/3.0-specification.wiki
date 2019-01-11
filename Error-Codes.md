@@ -100,7 +100,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0013 | It is a dynamic error if the specified namespace bindings are inconsistent; that is, if the same prefix is bound to two different namespace names. |
 | D0014 | It is a dynamic error for any unqualified attribute names other than “name”, “namespace”, or “value” to appear on a c:param element. |
 | D0015 | It is a dynamic error if a QName is specified and it cannot be resolved with the in-scope namespace declarations. |
-| D0016 | It is a dynamic error if the select expression on a p:input or p:with-input returns anything other than nodes (or an empty sequence). |
+| D0016 | It is a dynamic error if the select expression on a p:input or p:with-input returns attribute nodes or function items. |
 | D0017 | It is a dynamic error if the running pipeline attempts to invoke a step which the processor does not know how to perform. |
 | D0018 | It is a dynamic error if the c:parameter-set parameter list contains any elements other than c:param. |
 | D0019 | It is a dynamic error if any option value does not satisfy the type required for that option. |
@@ -247,4 +247,3 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0104 | It is a static error if the processor cannot load the function library. |
 | S0105 | It is a static error if a function imported from a library matches a function already known to the processor |
 | S0106 | It is a static error if the processor detects an error in the imported library. |
-
