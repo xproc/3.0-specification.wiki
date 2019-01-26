@@ -211,7 +211,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0068 | It is a static error if the port attribute is not specified, and the step identified has no primary output port. |
 | S0069 | It is a static error if the encoding specified is not supported by the implementation. |
 | S0070 | It is a static error if the URI is not a valid `xs:anyURI` |
-| S0071 | It is a static error if an XPath expression refers to the name of a variable that is not present in the in-scope bindings. |
+| S0071 | |
 | S0072 | It is a static error if the name of any output port on p:finally is the same as the name of any other output port in the p:try |
 | S0073 | It is a static error if any specified name is not the name of an in-scope step. |
 | S0074 | It is a static error if a p:choose has neither a p:when nor a p:otherwise. |
