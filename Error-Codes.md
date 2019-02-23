@@ -248,3 +248,4 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0105 | It is a static error if a function imported from a library matches a function already known to the processor |
 | S0106 | It is a static error if the processor detects an error in the imported library. |
 | S0107 | It is a static error if any static XPath error is encountered during the static analysis of an expression, e.g. because the expression is not syntactically valid, contains reference to unknown variables, or makes use of undeclared functions. |
+| S0108 | It is a static error if the p:if step does not specify a primary output port. |
