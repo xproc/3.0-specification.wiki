@@ -80,6 +80,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0087 | It is a dynamic error if the namespace attribute is not specified, the name contains a colon, and the specified prefix is not in the in-scope namespace bindings. |
 | C0088 | It is a dynamic error if the c:param element has a value attribute and is not empty. |
 | C0089 | It is a static error if the sequence type is not syntactically valid. |
+| C0090 | It is a dynamic error if the scheme is the resolved URI is not supported by p:directory-list. |
 
 ## Dynamic errors
 
