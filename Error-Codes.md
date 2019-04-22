@@ -86,14 +86,9 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 
 | Error code | Message    |
 |------------|------------|
-| D0005 | If the collection attribute is not specified, or if its value is false, it is a dynamic error if more than one document appears on the connection for the p:if test expression. |
-|  | If the collection attribute is not specified, or if its value is false, it is a dynamic error if more than one document appears on the connection for the p:when test expression. |
-|  | It is a dynamic error if more than one document appears on the connection for this input port. |
+| D0001 | It is a dynamic error if the XPath expression makes use of the context item, but the context item is undefined. |
 | D0006 | If sequence is not specified, or has the value false, then it is a dynamic error unless exactly one document appears on the declared port. |
 | D0007 | If sequence is not specified on p:output, or has the value false, then it is a dynamic error if the step does not produce exactly one document on the declared port. |
-| D0008 | It is a dynamic error if a document sequence appears where a document to be used as the context node is expected. |
-|  | It is a dynamic error if a sequence of more than one document appears on the connection for a p:variable. |
-|  | It is a dynamic error if a sequence of more than one document appears on the connection for a p:with-option. |
 | D0009 | It is a dynamic error if the element attribute on p:namespaces is specified and it does not identify a single element node. |
 | D0010 | It is a dynamic error if the match expression on p:viewport does not match an element or document. |
 | D0011 | It is a dynamic error if the resource referenced by a p:document element does not exist. |
