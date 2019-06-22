@@ -81,6 +81,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0088 | It is a dynamic error if the c:param element has a value attribute and is not empty. |
 | C0089 | It is a static error if the sequence type is not syntactically valid. |
 | C0090 | It is a dynamic error if the scheme is the resolved URI is not supported by p:directory-list. |
+| C0091 | It is a dynamic error if the document on port 'source' has more than one top-level element. |
 | C0092 | It is a dynamic error if as a consequence of changing or removing the namespace of an attribute the attribute's name is not unique on the respective element. |
 ## Dynamic errors
 
