@@ -83,6 +83,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0090 | It is a dynamic error if the scheme is the resolved URI is not supported by p:directory-list. |
 | C0091 | It is a dynamic error if the document on port 'source' has more than one top-level element. |
 | C0092 | It is a dynamic error if as a consequence of changing or removing the namespace of an attribute the attribute's name is not unique on the respective element. |
+| C0093 | It is a dynamic error if an error occurred during the static analysis of the XSLT stylesheet. |
 ## Dynamic errors
 
 | Error code | Message    |
