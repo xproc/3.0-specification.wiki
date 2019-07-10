@@ -84,6 +84,10 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0091 | It is a dynamic error if the document on port 'source' has more than one top-level element. |
 | C0092 | It is a dynamic error if as a consequence of changing or removing the namespace of an attribute the attribute's name is not unique on the respective element. |
 | C0093 | It is a dynamic error if an error occurred during the static analysis of the XSLT stylesheet. |
+| C0094 | It is a dynamic error if the any document supplied on the source port is not an XML documents, an HTML documents, or a Text documents when XSLT 2.0 is used. | 
+| C0095 | It is a dynamic error if an error occurred during the transformation. |
+| C0096 | It is a dynamic error if the transformation is terminated by XSLT message termination. |
+
 ## Dynamic errors
 
 | Error code | Message    |
