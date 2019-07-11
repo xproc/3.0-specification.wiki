@@ -254,3 +254,4 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0109 | It is a static error if options and variables that are the direct children of p:library are not declared static. |
 | S0110 | It is a static error if @xpath-version &lt; 3.1. |
 | S0111 | It is a static error if an unrecognized content type shortcut is specified. |
+| S0112 | It is a static error if p:finally declares a primary output port, either explicitly or implicitly. |
