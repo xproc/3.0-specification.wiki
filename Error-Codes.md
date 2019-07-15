@@ -111,7 +111,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0022 | It is a dynamic error if a processor that does not support PSVI annotations attempts to invoke a step which asserts that they are required. |
 | D0023 | It is a dynamic error if a DTD validation is performed and the document is not valid. |
 | D0025 | It is a dynamic error if the namespace attribute is specified on c:param, the name contains a colon, and the specified namespace is not the same as the in-scope namespace binding for the specified prefix. |
-| D0026 | It is a dynamic error if the select expression makes reference to the context node, size, or position when the context item is undefined. |
+| D0026 | **subsumed by D0001** |
 |  | It is a dynamic error if the select expression makes reference to the context node, size, or position. |
 | D0028 | It is a dynamic error if any attribute value does not satisfy the type required for that attribute. |
 | D0030 | It is a dynamic error if a step is unable or incapable of performing its function. |
