@@ -4,6 +4,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 
 | Error code | Message    |
 |------------|------------|
+| C0001 | It is a dynamic error if the value of 'overwrite-content-type' is not a text media type. |
 | C0002 | It is a dynamic error if the value starts with the string “--”. |
 | C0003 | It is a dynamic error if a username or password is specified without specifying an auth-method, if the requested auth-method isn't supported, or the authentication challenge contains an authentication method that isn't supported. |
 | C0004 | It is a dynamic error if the status-only attribute has the value true and the detailed attribute does not have the value true. |
