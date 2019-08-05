@@ -12,6 +12,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0006 | It is a dynamic error if the method is not specified on a c:request. |
 | C0007 | It is a dynamic error if p:xslt is invoked with version="2.0" and a key in parameters is associated
 with a map, an array, or a function. |
+| C0008 | It is a dynamic error if the supplied mode cannot be applied to the supplied stylesheet. |
 | C0010 | It is a dynamic error if an encoding of base64 is specified and the character set is not specified or if the specified character set is not supported by the implementation. |
 | C0012 | It is a dynamic error if the contents of the directory path are not available to the step due to access restrictions in the environment in which the pipeline is run. |
 | C0013 | It is a dynamic error if the pattern matches a processing instruction and the new name has a non-null namespace. |
