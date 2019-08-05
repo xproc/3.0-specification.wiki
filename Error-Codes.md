@@ -12,7 +12,9 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0006 | It is a dynamic error if the method is not specified on a c:request. |
 | C0007 | It is a dynamic error if p:xslt is invoked with version="2.0" and a key in parameters is associated with a map, an array, or a function. |
 | C0008 | It is a dynamic error if the supplied mode cannot be applied to the supplied stylesheet. |
+| C0009 | It is a dynamic error if the specified xquery version is not available. |
 | C0010 | It is a dynamic error if an encoding of base64 is specified and the character set is not specified or if the specified character set is not supported by the implementation. |
+| C0011 | It is a dynamic error if the specified schema version is not available. |
 | C0012 | It is a dynamic error if the contents of the directory path are not available to the step due to access restrictions in the environment in which the pipeline is run. |
 | C0013 | It is a dynamic error if the pattern matches a processing instruction and the new name has a non-null namespace. |
 | C0014 | It is a dynamic error if the XML namespace (http://www.w3.org/XML/1998/namespace) or the XMLNS namespace (http://www.w3.org/2000/xmlns/) is the value of either the from option or the to option. |
@@ -39,7 +41,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0035 | It is a dynamic error to specify both result-is-xml and wrap-result-lines. |
 | C0036 | It is a dynamic error if the requested hash algorithm is not one that the processor understands or if the value or parameters are not appropriate for that algorithm. |
 | C0037 | It is a dynamic error if the value provided is not a properly x-www-form-urlencoded value. |
-| C0038 | It is a dynamic error if the specified version is not available. |
+| C0038 | It is a dynamic error if the specified xslt version is not available. |
 | C0039 | It is a dynamic error if a sequence of documents (including an empty sequence) is provided to an XSLT 1.0 step. |
 | C0040 | It is a dynamic error if the document element of the document that arrives on the source port is not c:request. |
 | C0050 | It is a dynamic error if the URI scheme is not supported or the step cannot store to the specified location. |
