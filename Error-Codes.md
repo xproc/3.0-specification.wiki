@@ -93,6 +93,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0095 | It is a dynamic error if an error occurred during the transformation. |
 | C0096 | It is a dynamic error if the transformation is terminated by XSLT message termination. |
 | C0097 | It is a dynamic error if the sort-key can not be forced into the type required by data-type. |
+| C0098 | It is a dynamic error if a dynamic XPath error occurred while applying sort-key to a line. |
 
 ## Dynamic errors
 
