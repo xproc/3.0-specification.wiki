@@ -92,6 +92,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0094 | It is a dynamic error if the any document supplied on the source port is not an XML documents, an HTML documents, or a Text documents when XSLT 2.0 is used. | 
 | C0095 | It is a dynamic error if an error occurred during the transformation. |
 | C0096 | It is a dynamic error if the transformation is terminated by XSLT message termination. |
+| C0097 | It is a dynamic error if the sort-key can not be forced into the type required by data-type. |
 
 ## Dynamic errors
 
