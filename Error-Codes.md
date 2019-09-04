@@ -162,7 +162,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0069 | It is a dynamic error if the lexical value of the specified name contains a colon and the prefix is not bound to a namespace URI. |
 | D0070 | It is a dynamic error if a prefix suggestion is supplied, but no namespace URI is provided. |
 | D0071 | It is a dynamic error if a parameter sequence type is not syntactically valid. |
-
+| D0072 | It is a dynamic error if a document appearing on the input port of p:viewport is neither an XML document nor an HTML document. |
 
 ## Static errors
 
