@@ -97,6 +97,8 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0100 | It is a dynamic error if the document of port "manifest" does not conform to the given schema. |
 | C0101 | It is a dynamic error if the XQuery version used is "1.0" and a document appearing on source port is not an XML document, an HTML document, or a Text document. |
 | C0102 | It is a dynamic error if the XQuery version used is "1.0" and any key in parameters is associated to a value that is not an instance of the XQuery 1.0 and XPath 2.0 data model, e.g. with a map, an array, or a function. |
+| C0103 | It is a dynamic error if any error occurs during XQuery's static analysis phase. |
+| C0104 | It is a dynamic error if any error occurs during XQuery's dynamic evaluation phase. |
 
 ## Dynamic errors
 
