@@ -95,6 +95,10 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0098 | It is a dynamic error if a dynamic XPath error occurred while applying sort-key to a line. |
 | C0099 | It is a dynamic error if the result of applying sort-key to a given line (and possibly also applying the conversion indicated by data-type) results in a sequence with more than one item. |
 | C0100 | It is a dynamic error if the document of port "manifest" does not conform to the given schema. |
+| C0101 | It is a dynamic error if the XQuery version used is "1.0" and a document appearing on source port is
+not an XML document, an HTML document, or a Text document. |
+| C0102 | It is a dynamic error if the XQuery version used is "1.0" and any key in parameters is associated
+to a value that is not an instance of the XQuery 1.0 and XPath 2.0 data model, e.g. with a map, an array, or a function. |
 
 ## Dynamic errors
 
