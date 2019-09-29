@@ -99,6 +99,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0102 | It is a dynamic error if the XQuery version used is "1.0" and any key in parameters is associated to a value that is not an instance of the XQuery 1.0 and XPath 2.0 data model, e.g. with a map, an array, or a function. |
 | C0103 | It is a dynamic error if any error occurs during XQuery's static analysis phase. |
 | C0104 | It is a dynamic error if any error occurs during XQuery's dynamic evaluation phase. |
+| C0105 | It is a dynamic error if an XSLT 1.0 stylesheet is invoked and option <option>parameters</option> contains a value that is not an atomic value or a node. |
 
 ## Dynamic errors
 
