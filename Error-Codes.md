@@ -100,6 +100,8 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0103 | It is a dynamic error if any error occurs during XQuery's static analysis phase. |
 | C0104 | It is a dynamic error if any error occurs during XQuery's dynamic evaluation phase. |
 | C0105 | It is a dynamic error if an XSLT 1.0 stylesheet is invoked and option <option>parameters</option> contains a value that is not an atomic value or a node. |
+| C0106 | It is a dynamic error if duplicate keys are encountered and option <option>duplicates</option> has value “reject”. |
+| C0107 | It is a dynamic error if a document of a not supported document type appears on port <port>source</port> of <tag>p:json-merge</tag>. |
 
 ## Dynamic errors
 
