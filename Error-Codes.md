@@ -102,6 +102,8 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0105 | It is a dynamic error if an XSLT 1.0 stylesheet is invoked and option <option>parameters</option> contains a value that is not an atomic value or a node. |
 | C0106 | It is a dynamic error if duplicate keys are encountered and option <option>duplicates</option> has value “reject”. |
 | C0107 | It is a dynamic error if a document of a not supported document type appears on port <port>source</port> of <tag>p:json-merge</tag>. |
+| C0108 | It is a dynamic error if any prefix is not in-scope at the point where the p:namespace-delete occurs. |
+| C0109 | It is a dynamic error if a namespace is to be removed from an attribute and the element already has an attribute with the resulting name. |
 
 ## Dynamic errors
 
