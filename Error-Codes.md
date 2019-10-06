@@ -105,7 +105,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0108 | It is a dynamic error if any prefix is not in-scope at the point where the p:namespace-delete occurs. |
 | C0109 | It is a dynamic error if a namespace is to be removed from an attribute and the element already has an attribute with the resulting name. |
 | C0110 | It is a dynamic error if the evaluation of the XPath expression in option <option>key</option> for a given item return either a sequence, an array, a map, or a function. |
-
+| C0111 | It is a dynamic error if a document of a not supported document type appears on port <port>source</port> of <tag>p:json-join</tag>. |
 ## Dynamic errors
 
 | Error code | Message    |
