@@ -85,7 +85,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0087 | It is a dynamic error if the namespace attribute is not specified, the name contains a colon, and the specified prefix is not in the in-scope namespace bindings. |
 | C0088 | It is a dynamic error if the c:param element has a value attribute and is not empty. |
 | C0089 | It is a static error if the sequence type is not syntactically valid. |
-| C0090 | It is a dynamic error if the scheme is the resolved URI is not supported by p:directory-list. |
+| C0090 | It is a dynamic error if an implementation does not support directory listing for a specified scheme. |
 | C0091 | It is a dynamic error if the document on port 'source' has more than one top-level element. |
 | C0092 | It is a dynamic error if as a consequence of changing or removing the namespace of an attribute the attribute's name is not unique on the respective element. |
 | C0093 | It is a dynamic error if an error occurred during the static analysis of the XSLT stylesheet. |
@@ -107,10 +107,10 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0110 | It is a dynamic error if the evaluation of the XPath expression in option <option>key</option> for a given item return either a sequence, an array, a map, or a function. |
 | C0111 | It is a dynamic error if a document of a not supported document type appears on port <port>source</port> of <tag>p:json-join</tag>. |
 | C0112 | It is a dynamic error if more than one document appears on port "manifest". | 
-| C0113 | It is a dynamic error if an attempt is made to delete a non-empty and the recursive option was set to false |
+| C0113 | It is a dynamic error if an attempt is made to delete a non-empty directory and the recursive option was set to false |
 | C0114 | It is a dynamic error if the directory referenced by the href option cannot be created |
 | C0115 | It is a dynamic error if the resource referenced by the target option is an existing file or other file system object. |
-| C0116 | It is a dynamic error if the temporary file could not be created |
+| C0116 | It is a dynamic error if the temporary file could not be created. |
 
 
 ## Dynamic errors
