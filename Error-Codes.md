@@ -108,6 +108,10 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0111 | It is a dynamic error if a document of a not supported document type appears on port <port>source</port> of <tag>p:json-join</tag>. |
 | C0112 | It is a dynamic error if more than one document appears on port "manifest". | 
 | C0113 | It is a dynamic error if an attempt is made to delete a non-empty and the recursive option was set to false |
+| C0114 | It is a dynamic error if the directory referenced by the href option cannot be created |
+| C0115 | It is a dynamic error if the resource referenced by the target option is an existing file or other file system object. |
+| C0116 | It is a dynamic error if the temporary file could not be created |
+
 
 ## Dynamic errors
 
