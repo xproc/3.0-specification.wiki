@@ -181,7 +181,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0071 | It is a dynamic error if a parameter sequence type is not syntactically valid. |
 | D0072 | It is a dynamic error if a document appearing on the input port of p:viewport is neither an XML document nor an HTML document. |
 | D0073 | It is a dynamic error if the document returned by applying the subpipeline to the matched node is not an XML document, an HTML document, or a text document. |
-| D0074 | It is a dynamic error to provide a value that, after normalization by the p:urify() function is not an absolute URI. |
+
 
 ## Static errors
 
