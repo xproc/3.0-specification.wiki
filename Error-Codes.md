@@ -112,6 +112,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0115 | It is a dynamic error if the resource referenced by the target option is an existing file or other file system object. |
 | C0116 | It is a dynamic error if the temporary file could not be created. |
 | C0117 | It is a dynamic error if a report-format option was specified that the processor does not support. |
+| C0118 | It is a dynamic error if an archive manifest is invalid according to the specification. |
 
 
 ## Dynamic errors
