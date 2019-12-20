@@ -114,6 +114,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0117 | It is a dynamic error if a report-format option was specified that the processor does not support. |
 | C0118 | It is a dynamic error if an archive manifest is invalid according to the specification. |
 | C0119 | It is a dynamic error if option "flatten-to-depth" has any other value than '0', a positive integer, or 'unbounded'. |
+| C0120 | It is a dynamic error if the "relative-to" option is not present and the document on the "source" port does not have a base URI. |
 
 
 ## Dynamic errors
