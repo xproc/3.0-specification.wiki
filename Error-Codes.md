@@ -189,7 +189,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0075 | It is a dynamic error if a relative path with a drive letter is attempted to be resolved against a path with a different drive letter or with no drive letter at all. |
 | D0076 | It is a dynamic error if the operating system does not identify as “Windows” and if a file system path or a file URI has an authority (host name) component. |
 | D0077 | It is a dynamic error if a relative path in the file scheme is attempted to be resolved against a path with a different scheme. |
-
+| D0078 | It is a dynamic error if the loaded document cannot be represented as an HTML document in the XPath data model. |
 
 
 ## Static errors
