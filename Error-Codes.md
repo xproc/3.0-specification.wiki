@@ -116,7 +116,12 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0119 | It is a dynamic error if option "flatten-to-depth" has any other value than '0', a positive integer, or 'unbounded'. |
 | C0120 | It is a dynamic error if the "relative-to" option is not present and the document on the "source" port does not have a base URI. |
 | C0121 | It is a dynamic error if any document appears on port “secondary“ with an invalid base URI. |
-
+| C0122 | It is a dynamic error if the given method is not supported. |
+| C0123 | It is a dynamic error if any key in the "auth" map is associated with a value that is not an instance of the required type. |
+| C0124 | It is a dynamic error if any key in the "parameters" map is associated with a value that is not an instance of the required type. |
+| C0125 | It is a dynamic error if key "multipart" is associated with false() and a multipart response is detected. |
+| C0126 | It is a dynamic error if the XPath expression in assert evaluates to false. |
+| C0127 |  It is a dynamic error if the effective map from which the HTPP headers are constructed contains two keys which are case-blind equal (fn:uppercase($key1) = fn:uppercase($key2)) | 
 
 ## Dynamic errors
 
