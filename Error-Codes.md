@@ -122,6 +122,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0125 | It is a dynamic error if key "multipart" is associated with false() and a multipart response is detected. |
 | C0126 | It is a dynamic error if the XPath expression in assert evaluates to false. |
 | C0127 |  It is a dynamic error if the effective map from which the HTPP headers are constructed contains two keys which are case-blind equal (fn:uppercase($key1) = fn:uppercase($key2)) | 
+| C0128 | It is a dynamic error is the URI's scheme is not supported in p:http-request. |
 
 ## Dynamic errors
 
