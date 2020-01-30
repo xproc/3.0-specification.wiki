@@ -124,6 +124,11 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0127 |  It is a dynamic error if the effective map from which the HTPP headers are constructed contains two keys which are case-blind equal (fn:uppercase($key1) = fn:uppercase($key2)) | 
 | C0128 | It is a dynamic error is the URI's scheme is not supported in p:http-request. |
 | C0129 | It is a dynamic error if the requested HTTP version is not supported. |
+| C0130 | It is a dynamic error if the content-type specified is not a valid content-type |
+| C0131 | It is a dynamic error if the processor cannot support the requested encoding. |
+| C0132 | It is a dynamic error if the override-content-type cannot be supported. |
+| C0133 | It is a dynamic error if more than one document appears on the source port and a content-type that does not begin "multipart/" is provided. |
+
 
 ## Dynamic errors
 
