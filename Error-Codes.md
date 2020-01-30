@@ -123,6 +123,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0126 | It is a dynamic error if the XPath expression in assert evaluates to false. |
 | C0127 |  It is a dynamic error if the effective map from which the HTPP headers are constructed contains two keys which are case-blind equal (fn:uppercase($key1) = fn:uppercase($key2)) | 
 | C0128 | It is a dynamic error is the URI's scheme is not supported in p:http-request. |
+| C0129 | It is a dynamic error if the requested HTTP version is not supported. |
 
 ## Dynamic errors
 
