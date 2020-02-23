@@ -128,6 +128,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0131 | It is a dynamic error if the processor cannot support the requested encoding. |
 | C0132 | It is a dynamic error if the override-content-type cannot be supported. |
 | C0133 | It is a dynamic error if more than one document appears on the source port and a content-type that does not begin "multipart/" is provided. |
+| C0134 | It is a dynamic error if an implementation does not support file-info for a specified scheme. |
 
 
 ## Dynamic errors
