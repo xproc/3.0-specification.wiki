@@ -131,8 +131,9 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0134 | It is a dynamic error if an implementation does not support file-info for a specified scheme. |
 | C0135 | It is a dynamic error if the file infos are not available to the step due to access restrictions in the environment in which the pipeline is run. |
 | C0136 | It is a dynamic error if an implementation does not support p:file-touch for a specified scheme. |
-| C0137 | It is a dynamic error if p:file-touch can not perform due to access restrictions in the environment in which the pipeline is run. |
-
+| C0137 | It is a dynamic error if p:file-touch can be completed due to access restrictions in the environment in which the pipeline is run. |
+| C0138 | It is a dynamic error if an implementation does not support p:file-create-tempfile for a specified scheme. |
+| C0139 | It is a dynamic error if p:file-create-tempfile can be completed due to access restrictions in the environment in which the pipeline is run. |
 
 ## Dynamic errors
 
