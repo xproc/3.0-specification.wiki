@@ -138,6 +138,8 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0141 | It is a dynamic error if p:file-mkdir can be completed due to access restrictions in the environment in which the pipeline is run. |
 | C0142 | It is a dynamic error if an implementation does not support p:file-delete for a specified scheme. |
 | C0143 | It is a dynamic error if p:file-delete can be completed due to access restrictions in the environment in which the pipeline is run. |
+| C0144 | It is a dynamic error if an implementation does not support p:file-copy for a specified scheme. |
+| C0145 | It is a dynamic error if p:file-copy can be completed due to access restrictions in the environment in which the pipeline is run. |
 
 ## Dynamic errors
 
