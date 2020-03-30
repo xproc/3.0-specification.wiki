@@ -141,6 +141,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0144 | It is a dynamic error if an implementation does not support p:file-copy for a specified scheme. |
 | C0145 | It is a dynamic error if p:file-copy can be completed due to access restrictions in the environment in which the pipeline is run. |
 | C0146 | It is a dynamic error if the specified value for the override-content-types option is not an array of arrays, where the inner arrays have exactly two members of type xs:string. |
+| C0147 | It is a dynamic error if the specified value is not a valid XPath regular expression. |
 
 ## Dynamic errors
 
