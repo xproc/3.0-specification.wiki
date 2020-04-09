@@ -65,7 +65,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 |  | It is a dynamic error to encounter an opening curly brace “{”. |
 | C0068 | It is a dynamic error if more than one document appears on the source port. |
 | C0069 | It is a dynamic error if the properties map contains a key equal to the string “content-type”. |
-| C0070 | It is a dynamic error if the supplied content-type is not a valid media type of the form “type/subtype+ext”. |
+| C0070 |  |
 | C0071 | It is a dynamic error if the p:cast-content-type step cannot perform the requested cast. |
 | C0072 | It is a dynamic error if the c:data contains content is not a valid base64 string. |
 | C0073 | It is a dynamic error if the c:data element does not have a content-type attribute. |
@@ -124,7 +124,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0127 |  It is a dynamic error if the effective map from which the HTPP headers are constructed contains two keys which are case-blind equal (fn:uppercase($key1) = fn:uppercase($key2)) | 
 | C0128 | It is a dynamic error is the URI's scheme is not supported in p:http-request. |
 | C0129 | It is a dynamic error if the requested HTTP version is not supported. |
-| C0130 | It is a dynamic error if the content-type specified is not a valid content-type |
+| C0130 | |
 | C0131 | It is a dynamic error if the processor cannot support the requested encoding. |
 | C0132 | It is a dynamic error if the override-content-type cannot be supported. |
 | C0133 | It is a dynamic error if more than one document appears on the source port and a content-type that does not begin "multipart/" is provided. |
@@ -217,6 +217,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0076 | It is a dynamic error if the operating system does not identify as “Windows” and if a file system path or a file URI has an authority (host name) component. |
 | D0077 | It is a dynamic error if a relative path in the file scheme is attempted to be resolved against a path with a different scheme. |
 | D0078 | It is a dynamic error if the loaded document cannot be represented as an HTML document in the XPath data model. |
+| D0079 | It is a dynamic error if the supplied content-type is not a valid media type of the form “type/subtype+ext”. |
 
 
 ## Static errors
