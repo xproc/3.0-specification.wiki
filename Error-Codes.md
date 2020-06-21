@@ -260,6 +260,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0038 | It is a static error if any required attribute is not provided. |
 | S0041 | It is a static error to specify both binding and element on the same p:namespaces element. |
 | S0042 | It is a static error to attempt to provide a connection for an input port on the declaration of an atomic step. |
+| S0043 | It is a static error to specify a port name on p:with-input for p:for-each, p:viewport, p:choose, p:when, or p:if. |
 | S0044 | It is a static error if any element in the XProc namespace or any step has element children other than those specified for it by this specification. In particular, the presence of atomic steps for which there is no visible declaration may raise this error. |
 | S0048 | It is a static error to use a declared step as a compound step. |
 | S0051 | It is a static error if the except-prefixes attribute on p:namespaces does not contain a list of tokens or if any of those tokens is not a prefix bound to a namespace in the in-scope namespaces of the p:namespaces element. |
