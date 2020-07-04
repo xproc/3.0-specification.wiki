@@ -148,6 +148,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0151 | It is a dynamic error if the document supplied on port "schema" is not a valid Schematron document. |
 | C0152 | It is a dynamic error if the document supplied on port "schema" is not a valid XML schema document. |
 | C0153 | It is a dynamic error if the document supplied on port "schema" can not be interpreted as RELAX NG grammar. |
+| C0154 | It is a dynamic error if the document supplied on port "schema" is not a valid NVDL document. |
 ## Dynamic errors
 
 | Error code | Message    |
