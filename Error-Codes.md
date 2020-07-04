@@ -146,6 +146,8 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0149 | It is a dynamic error if p:file-move can be completed due to access restrictions in the environment in which the pipeline is run. |
 | C0150 | It is a dynamic error if applying the XPath expression in test to a context item results in an error. |
 | C0151 | It is a dynamic error if the document supplied on port "schema" is not a valid Schematron document. |
+| C0152 | It is a dynamic error if the document supplied on port "schema" is not a valid XML schema document. |
+| C0153 | It is a dynamic error if the document supplied on port "schema" can not be interpreted as RELAX NG grammar. |
 ## Dynamic errors
 
 | Error code | Message    |
