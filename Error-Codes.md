@@ -47,8 +47,8 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0050 | It is a dynamic error if the URI scheme is not supported or the step cannot store to the specified location. |
 | C0051 | It is a dynamic error if the content-type specified is not supported by the implementation. |
 | C0052 | It is a dynamic error if the encoding specified is not supported by the implementation. |
-| C0053 | It is a dynamic error if the assert-valid option is true and the input document is not valid. |
-| C0054 | It is a dynamic error if the assert-valid option is true and any Schematron assertions fail. |
+| C0053 | It is a dynamic error if the assert-valid option on p:validate-with-nvdl is true and the input document is not valid. |
+| C0054 | It is a dynamic error if the assert-valid option on p:validate-with-schematron is true and any Schematron assertions fail. |
 | C0055 | It is a dynamic error if the implementation does not support the specified mode. |
 | C0056 | It is a dynamic error if the specified initial mode or named template cannot be applied to the specified stylesheet. |
 | C0057 | It is a dynamic error if the sequence that results from evaluating the XQuery contains items other than documents and elements. |
@@ -149,6 +149,8 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0152 | It is a dynamic error if the document supplied on port "schema" is not a valid XML schema document. |
 | C0153 | It is a dynamic error if the document supplied on port "schema" can not be interpreted as RELAX NG grammar. |
 | C0154 | It is a dynamic error if the document supplied on port "schema" is not a valid NVDL document. |
+| C0155 | It is a dynamic error if the assert-valid option on p:validate-with-relax-ng is true and the input document is not valid. |
+| C0156 | It is a dynamic error if the assert-valid option on p:validate-with-xml-schema is true and the input document is not valid. |
 ## Dynamic errors
 
 | Error code | Message    |
