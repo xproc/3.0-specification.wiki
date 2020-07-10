@@ -151,6 +151,8 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0154 | It is a dynamic error if the document supplied on port "schema" is not a valid NVDL document. |
 | C0155 | It is a dynamic error if the assert-valid option on p:validate-with-relax-ng is true and the input document is not valid. |
 | C0156 | It is a dynamic error if the assert-valid option on p:validate-with-xml-schema is true and the input document is not valid. |
+| C0157 | It is a dynamic error if the href option on p:file-copy names a directory, but the target names a file. |
+| C0158 | It is a dynamic error if the href option on p:file-move names a directory, but the target names a file. |
 ## Dynamic errors
 
 | Error code | Message    |
