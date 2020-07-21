@@ -156,6 +156,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0159 | It is a dynamic error if any key in the “auth” map is associated with a value that is not an instance of the required type. |
 | C0160 | It is a dynamic error if any key in the “parameters” map is associated with a value that is not an instance of the required type. |
 | C0161 | It is a dynamic error if the first document on the source port does not conform to the required format. |
+| C0162 | It is a dynamic error if the email cannot be send. |
 
 ## Dynamic errors
 
