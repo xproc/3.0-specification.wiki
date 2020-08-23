@@ -75,18 +75,14 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0077 | It is a dynamic error if the media types of the documents supplied are incompatible with the specified comparison method |
 | C0078 | It is a dynamic error if fail-on-timeout is specified as true and a value is given for timeout and the http-request is not finished in the time specified by timeout. |
 | C0079 | It is a dynamic error if the parameters map on p:cast-content-type contains an entry whose key is defined by the implementation and whose value is not valid for that key. |
-| C0080 | It is a dynamic error if the pipeline input to the p:run step is not a valid pipeline. |
-| C0081 | It is a dynamic error if the pipeline has inputs that are not specified on the p:run step. |
-| C0082 | It is a dynamic error if the pipeline has required options that are not specified on the p:run step. |
-| C0083 | It is a dynamic error if the namespace attribute is specified, the name contains a colon, and the specified namespace is not the same as the in-scope namespace binding for the specified prefix..|
-| C0084 | It is a dynamic error if the parameter list contains any elements other than c:param. |
-| C0085 | It is a dynamic error for any unqualified attribute names other than “name”, “namespace”, or “value” to appear on a c:param element. |
-| C0086 | It is a dynamic error for any unqualified attribute names to appear on a c:param-set element. |
-| C0087 | It is a dynamic error if the namespace attribute is not specified, the name contains a colon, and the specified prefix is not in the in-scope namespace bindings. |
-| C0088 | It is a dynamic error if the c:param element has a value attribute and is not empty. |
-| C0089 | It is a static error if the sequence type is not syntactically valid. |
-| C0090 | It is a dynamic error if an implementation does not support directory listing for a specified scheme. |
-| C0091 | It is a dynamic error if the document on port 'source' has more than one top-level element. |
+| C0080 | It is a dynamic error if the number of documents on the archive does not match the expected number of archive input documents for the given format and command. |
+| C0081 | It is a dynamic error if the format of the archive does not match the format as specified in the format option. |
+| C0083 | It is a dynamic error if the namespace attribute is specified, the name contains a colon, and the specified namespace is not the same as the in-scope namespace binding for the specified prefix. (Used where?) |
+| C0084 | It is a dynamic error if two or more documents appear on the p:archive step's source port that have the same base URI or if any document that appears on the source port has no base URI. |
+| C0085 | It is a dynamic error if the format of the archive does not match the specified format, cannot be understood, determined and/or processed. |
+| C0089 | It is a static error if the sequence type is not syntactically valid. (Used where? Maybe a `c:param` remnant) |
+| C0090 | It is a dynamic error if an implementation does not support directory listing for a specified scheme. (Used where?) |
+| C0091 | It is a dynamic error if the document on port 'source' has more than one top-level element. (Used where?) |
 | C0092 | It is a dynamic error if as a consequence of changing or removing the namespace of an attribute the attribute's name is not unique on the respective element. |
 | C0093 | It is a dynamic error if an error occurred during the static analysis of the XSLT stylesheet. |
 | C0094 | It is a dynamic error if the any document supplied on the source port is not an XML documents, an HTML documents, or a Text documents when XSLT 2.0 is used. | 
@@ -156,7 +152,10 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0159 | It is a dynamic error if any key in the “auth” map is associated with a value that is not an instance of the required type. |
 | C0160 | It is a dynamic error if any key in the “parameters” map is associated with a value that is not an instance of the required type. |
 | C0161 | It is a dynamic error if the first document on the source port does not conform to the required format. |
-| C0162 | It is a dynamic error if the email cannot be send. |
+| C0162 | It is a dynamic error if the email cannot be sent. |
+| C0200 | It is a dynamic error if the pipeline input to the p:run step is not a valid pipeline. |
+| C0201 | It is a dynamic error if the dynamically executed pipeline implicitly or explicitly declares a primary input port with a different name than implicitly or explicitly specified in the p:run invocation. |
+| C0202 | It is a dynamic error if the dynamically executed pipeline implicitly or explicitly declares a primary output port with a different name than implicitly or explicitly specified in the p:run invocation. |
 
 ## Dynamic errors
 
