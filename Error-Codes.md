@@ -157,6 +157,8 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0201 | It is a dynamic error if the dynamically executed pipeline implicitly or explicitly declares a primary input port with a different name than implicitly or explicitly specified in the p:run invocation. |
 | C0202 | It is a dynamic error if the dynamically executed pipeline implicitly or explicitly declares a primary output port with a different name than implicitly or explicitly specified in the p:run invocation. |
 | C0203 | It is a dynamic error if the specified boundary is not valid. |
+| C0204 | It is a dynamic error if the requested content type is unsupported. |
+
 
 ## Dynamic errors
 
@@ -233,7 +235,6 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0078 | It is a dynamic error if the loaded document cannot be represented as an HTML document in the XPath data model. |
 | D0079 | It is a dynamic error if the supplied content-type is not a valid media type of the form “type/subtype+ext”. |
 | D0080 | It is a dynamic error if the filepath is relative and the basedir is non-hierarchical. |
-
 
 ## Static errors
 
