@@ -337,3 +337,4 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0110 | It is a static error if @xpath-version &lt; 3.1. |
 | S0111 | It is a static error if an unrecognized content type shortcut is specified. |
 | S0112 | It is a static error if p:finally declares a primary output port, either explicitly or implicitly. |
+| S0113 | It is a static error if the value of a [p:]expand-text or [p:]inline-expand-text does not have the value "true" or "false" |
