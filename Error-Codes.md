@@ -339,3 +339,4 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | S0112 | It is a static error if p:finally declares a primary output port, either explicitly or implicitly. |
 | S0113 | It is a static error if the value of a [p:]expand-text or [p:]inline-expand-text does not have the value "true" or "false" |
 | S0114 | It is a static error if a port name is provided and the step type being invoked does not have an input port declared with that name |
+| S0115 | It is a static error to attempt to invoke an external step that the processor does not support. |
