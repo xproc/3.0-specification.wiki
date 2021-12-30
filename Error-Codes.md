@@ -158,6 +158,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0202 | It is a dynamic error if the dynamically executed pipeline implicitly or explicitly declares a primary output port with a different name than implicitly or explicitly specified in the p:run invocation. |
 | C0203 | It is a dynamic error if the specified boundary is not valid. |
 | C0204 | It is a dynamic error if the requested content type is unsupported. |
+| C0205 | It is a dynamic error if the input cannot be parsed. |
 
 
 ## Dynamic errors
