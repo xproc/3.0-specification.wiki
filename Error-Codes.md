@@ -153,6 +153,9 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0160 | It is a dynamic error if any key in the “parameters” map is associated with a value that is not an instance of the required type. |
 | C0161 | It is a dynamic error if the first document on the source port does not conform to the required format. |
 | C0162 | It is a dynamic error if the email cannot be sent. |
+| C0163 | It is a dynamic error if the selected version is not supported. |
+| C0164 | It is a dynamic error if the document supplied on schema port is not a valid JSON schema document in the selected version. |
+| C0165 | It is a dynamic error  if the assert-valid option on p:validate-with-json-schema is true and the input document is not valid. |
 | C0200 | It is a dynamic error if the pipeline input to the p:run step is not a valid pipeline. |
 | C0201 | It is a dynamic error if the dynamically executed pipeline implicitly or explicitly declares a primary input port with a different name than implicitly or explicitly specified in the p:run invocation. |
 | C0202 | It is a dynamic error if the dynamically executed pipeline implicitly or explicitly declares a primary output port with a different name than implicitly or explicitly specified in the p:run invocation. |
