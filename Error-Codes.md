@@ -36,6 +36,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0028 | it is a dynamic error if the content of the c:body element does not consist entirely of characters |
 | C0029 | It is a dynamic error if an XInclude error occurs during processing. |
 | C0030 | It is a dynamic error if the override-content-type value cannot be used (e.g. text/plain to override image/png). |
+| C0032 | It is a dynamic error if more than one document appears on the source port of the p:os-exec step. |
 | C0033 | It is a dynamic error if the command cannot be run. |
 | C0034 | It is a dynamic error if the current working directory cannot be changed to the value of the cwd option. |
 | C0035 | It is a dynamic error to specify both result-is-xml and wrap-result-lines. |
