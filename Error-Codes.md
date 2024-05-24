@@ -158,12 +158,13 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0164 | It is a dynamic error if the document supplied on schema port is not a valid JSON schema document in the selected version. |
 | C0165 | It is a dynamic error  if the assert-valid option on p:validate-with-json-schema is true and the input document is not valid. |
 | C0200 | It is a dynamic error if the pipeline input to the p:run step is not a valid pipeline. |
-| C0201 | It is a dynamic error if the dynamically executed pipeline implicitly or explicitly declares a primary input port with a different name than implicitly or explicitly specified in the p:run invocation. |
-| C0202 | It is a dynamic error if the dynamically executed pipeline implicitly or explicitly declares a primary output port with a different name than implicitly or explicitly specified in the p:run invocation. |
+| C0201 | It is a dynamic error if the p:uncompress step cannot perform the requested content-type cast. |
+| C0202 | It is a dynamic error if the compression format cannot be understood, determined and/or processed. |
 | C0203 | It is a dynamic error if the specified boundary is not valid. |
 | C0204 | It is a dynamic error if the requested content type is unsupported. |
 | C0205 | It is a dynamic error if the input cannot be parsed. |
-
+| C0206 | It is a dynamic error if the dynamically executed pipeline implicitly or explicitly declares a primary input port with a different name than implicitly or explicitly specified in the p:run invocation. (Was C0201) |
+| C0207 | It is a dynamic error if the dynamically executed pipeline implicitly or explicitly declares a primary output port with a different name than implicitly or explicitly specified in the p:run invocation. (Was C0202)|
 
 ## Dynamic errors
 
