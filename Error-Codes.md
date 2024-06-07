@@ -165,6 +165,8 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0205 | It is a dynamic error if the input cannot be parsed. |
 | C0206 | It is a dynamic error if the dynamically executed pipeline implicitly or explicitly declares a primary input port with a different name than implicitly or explicitly specified in the p:run invocation. (Was C0201) |
 | C0207 | It is a dynamic error if the dynamically executed pipeline implicitly or explicitly declares a primary output port with a different name than implicitly or explicitly specified in the p:run invocation. (Was C0202)|
+| C0208 | It is a dynamic error to attempt to perform DTD validation on a document that doesn't specify a system identifier |
+| C0208 | It is a dynamic error to attempt to output an external entity that doesn't provide a system identifier |
 
 ## Dynamic errors
 
