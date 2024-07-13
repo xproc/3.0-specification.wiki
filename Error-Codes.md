@@ -157,6 +157,8 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0163 | It is a dynamic error if the selected version is not supported. |
 | C0164 | It is a dynamic error if the document supplied on schema port is not a valid JSON schema document in the selected version. |
 | C0165 | It is a dynamic error  if the assert-valid option on p:validate-with-json-schema is true and the input document is not valid. |
+| C0166 | It is a dynamic error if p:css-formatter can not produce the requested document. |
+| C0167 | It is a dynamic error if p:xsl-formatter can not produce the requested document. |
 | C0200 | It is a dynamic error if the pipeline input to the p:run step is not a valid pipeline. |
 | C0201 | It is a dynamic error if the p:uncompress step cannot perform the requested content-type cast. |
 | C0202 | It is a dynamic error if the compression format cannot be understood, determined and/or processed. |
