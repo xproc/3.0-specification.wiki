@@ -170,6 +170,8 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0208 | It is a dynamic error to attempt to perform DTD validation on a document that doesn't specify a system identifier |
 | C0209 | It is a dynamic error to attempt to output an external entity that doesn't provide a system identifier |
 | C0210 | It is a dynamic error if validation fails in p:validate-with-dtd |
+| C0211 | It is a dynamic error if more than one document appears on the source port |
+| C0212 | It is a dynamic error if the grammar is not a valid Invisible XML grammar |
 
 ## Dynamic errors
 
