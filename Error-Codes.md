@@ -249,6 +249,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0079 | It is a dynamic error if the supplied content-type is not a valid media type of the form “type/subtype+ext”. |
 | D0080 | It is a dynamic error if the filepath is relative and the basedir is non-hierarchical. |
 | D0081 | It is a dynamic error if the c:param element has a value attribute and is not empty. |
+| D0082 | It is a dynamic error if the value of a c:param element does not satisfy the required sequence type |
 
 ## Static errors
 
