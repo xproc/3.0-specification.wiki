@@ -250,6 +250,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0080 | It is a dynamic error if the filepath is relative and the basedir is non-hierarchical. |
 | D0081 | It is a dynamic error if the c:param element has a value attribute and is not empty. |
 | D0082 | It is a dynamic error if the value of a c:param element does not satisfy the required sequence type |
+| D0083 | It is a dynamic error if an XPath expression cannot be evaluated, e.g. because the expression is not syntactically valid, contains reference to unknown variables, or makes use of undeclared functions. |
 
 ## Static errors
 
