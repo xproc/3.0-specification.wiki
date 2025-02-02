@@ -251,6 +251,7 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | D0081 | It is a dynamic error if the c:param element has a value attribute and is not empty. |
 | D0082 | It is a dynamic error if the value of a c:param element does not satisfy the required sequence type |
 | D0083 | It is a dynamic error if an XPath expression cannot be evaluated, e.g. because the expression is not syntactically valid, contains reference to unknown variables, or makes use of undeclared functions. |
+| D0084 | It is a dynamic error if a text-value-template contains an expression that returns an attribute node |
 
 ## Static errors
 
