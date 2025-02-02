@@ -172,7 +172,6 @@ This page summarizes the error codes used in the XProc specifications. If you ad
 | C0210 | It is a dynamic error if validation fails in p:validate-with-dtd |
 | C0211 | It is a dynamic error if more than one document appears on the source port |
 | C0212 | It is a dynamic error if the grammar is not a valid Invisible XML grammar |
-| C0213 | It is a dynamic error if the specified encoding is not supported |
 
 ## Dynamic errors
 
